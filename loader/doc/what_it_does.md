@@ -1,4 +1,4 @@
-# What This Loader Does
+# What This Custom C Loader Does
 
 This software is a **payload loader** designed to run a hidden file (`encrypted_shell.bin`) silently inside the memory of a legitimate Windows process (**explorer.exe**). 
 
