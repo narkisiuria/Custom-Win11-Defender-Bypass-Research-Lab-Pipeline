@@ -1,4 +1,4 @@
-# Flow Explanation: Attack Lifecycle
+# Flow Explanation: Attack's Flow
 
 This sequence outlines the complete setup phase on the **Kali Linux** attacker machine. It follows a logical pipeline: generating the raw agent, scrambling it to beat static scans, building the delivery executable, hosting the tools, and waiting for the connection.
 
