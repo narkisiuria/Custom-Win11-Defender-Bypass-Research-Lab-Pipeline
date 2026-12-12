@@ -111,6 +111,3 @@ To hunt or block this exact pipeline pattern, defenders can leverage the followi
 - [x] Hidden remote process injection defeating Windows 11 Defender
 - [x] Automated registry persistence workflow
 - [ ] UAC bypass implementation to High Integrity
-- [ ] SYSTEM context elevation via Local Privilege Escalation (LPE)
-- [ ] LSASS memory dumping / credential harvesting
-- [ ] Pass-the-Hash lateral movement capabilities
