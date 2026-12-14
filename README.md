@@ -1,5 +1,12 @@
 # Custom Win 11 Defender Bypass Research Lab Pipeline
 
+![C](https://img.shields.io/badge/Language-C-lightgrey)
+![Python](https://img.shields.io/badge/Language-Python-yellow)
+![PowerShell](https://img.shields.io/badge/Language-PowerShell-blue)
+![Platform](https://img.shields.io/badge/Platform-Windows%2011-red)
+![Category](https://img.shields.io/badge/Category-Red%20Team%20%2F%20AV%20Evasion-critical)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+
 A custom Windows Defender bypass and persistence pipeline built for Red Team education and lab practice. This repository provides an end-to-end (ETE) blueprint and documentation suite demonstrating how custom loaders, stagers, and encryption routines interact to defeat modern security controls on a fully updated Windows 11 host with Cloud Protection enabled.
 
 ---
